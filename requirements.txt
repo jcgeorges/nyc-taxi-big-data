@@ -1,0 +1,8 @@
+pyspark
+delta-spark
+numpy
+pandas
+matplotlib
+scikit-learn
+jupyter
+pyarrow

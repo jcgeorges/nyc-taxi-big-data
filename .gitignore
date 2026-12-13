@@ -1,0 +1,44 @@
+# Données volumineuses
+data/*
+!data/README.md
+
+*.parquet
+*.delta
+*.csv
+*.dbc
+*.zip
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+
+# Databricks
+.databricks/
+.databrickscfg
+spark-warehouse/
+metastore_db/
+
+# Machine Learning
+mlruns/
+mlartifacts/
+models/
+checkpoints/
+
+# LaTeX
+*.aux
+*.log
+*.toc
+*.out
+*.lof
+*.lot
+*.synctex.gz
+*.fls
+*.fdb_latexmk
+
+# Fichiers système
+.DS_Store
+.vscode/
